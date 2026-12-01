@@ -1,6 +1,6 @@
 {
   "title": "贾聪伟公开网络资料包",
-  "checked_at": "2026-11-25",
+  "checked_at": "2026-12-01",
   "timezone": "Asia/Taipei（UTC+8）",
   "subject": {
     "name_zh": "贾聪伟",
@@ -306,6 +306,18 @@
       "status": "非本人",
       "checked": "2026-11-25",
       "source_note": "公开书籍与个人网站；同名不同人"
+    },
+    {
+      "platform": "领英",
+      "account": "Thomas Christ（thomas-christ-81116319a）",
+      "url": "https://www.linkedin.com/in/thomas-christ-81116319a",
+      "what": "公开搜索摘要写：Chief Data Scientist，德国 prognostica GmbH（维尔茨堡），数学博士，做预测与数据科学。与沈阳书法美育身份不符，与英文名 Thomas Christ 同名而已。",
+      "last_activity": "有近期领英动态",
+      "status": "非本人",
+      "checked": "2026-12-01",
+      "source_note": "公开搜索摘要；2026-12-01 新增",
+      "new": true
     }
-  ]
+  ],
+  "updated_note": "2026-12-01 月更：新增 1 条（非本人）；其余无变化，领英 wisdomfirst 摘要与上月一致。"
 }
